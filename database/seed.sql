@@ -1,0 +1,1 @@
+-- No demo records are inserted. The first registered user becomes the administrator.\n

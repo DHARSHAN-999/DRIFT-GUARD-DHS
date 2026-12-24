@@ -1,0 +1,10 @@
+import { Router } from "express";
+import { authenticate } from "../middleware/auth.js";
+import { asyncHandler } from "../utils/asyncHandler.js";
+import { listDomains,createDomain,updateDomain,deleteDomain,scanNow,scanHistory,scanDetail } from "../controllers/domainController.js";
+const router=Router(); router.use(authenticate);
+router.get("/",asyncHandler(listDomains)); router.post("/",asyncHandler(createDomain));
+router.patch("/:id",asyncHandler(updateDomain)); router.delete("/:id",asyncHandler(deleteDomain));
+router.post("/:id/scan",asyncHandler(scanNow)); router.get("/:id/scans",asyncHandler(scanHistory));
+router.get("/scans/:scanId",asyncHandler(scanDetail));
+export default router;

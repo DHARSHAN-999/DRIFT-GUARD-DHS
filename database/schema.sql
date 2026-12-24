@@ -1,0 +1,1 @@
+-- Canonical schema is applied by backend/src/database/init.js using CREATE TABLE IF NOT EXISTS.\n-- Run from backend/: npm run db:init\n
